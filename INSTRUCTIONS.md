@@ -1,9 +1,9 @@
 # Seating instructions
 
 ## For the agent
-Select `ourapps-ae/seating` once per recipe. Map the recipe's players question to `minimumPlayers` and `maximumPlayers`. Connect the `guest-identity` requirement to the guest-identity component, then connect the provided `seating` to turn-engine (as `seating`), computer-players (as `seating`) and tournament (as `seating`). Seating is `random` unless the house rules say `order`.
+Select `clodhub/seating` once per recipe. Map the recipe's players question to `minimumPlayers` and `maximumPlayers`. Connect the `guest-identity` requirement to the guest-identity component, then connect the provided `seating` to turn-engine (as `seating`), computer-players (as `seating`) and tournament (as `seating`). Seating is `random` unless the house rules say `order`.
 
-- Select package `ourapps-ae/seating` version `0.9.0`.
+- Select package `clodhub/seating` version `0.10.0`.
 - Settings to configure:
   - `minimumPlayers` (integer; optional; default `2`)
   - `maximumPlayers` (integer; optional; default `9`)
@@ -23,4 +23,4 @@ From the component directory:
 - `node --test tests/web.test.ts` (web, required-local; tools: node 26.5)
 - `python3 tests/native.py apple` (apple, platform; tools: python3 3.12, swiftc 6.4)
 - `python3 tests/native.py android` (android, platform; tools: python3 3.12, kotlinc 2.2, java 26.0)
-- `python3 -m aepm review <digest> --store STORE --policy POLICY --trusted --allow-network` checks an archive fetched with `python3 -m aepm fetch ourapps-ae/seating@VERSION --store STORE --from https://ourapps.app` and runs its suites.
+- `python3 -m aepm review <digest> --store STORE --policy POLICY --trusted --allow-network` checks an archive fetched with `python3 -m aepm fetch clodhub/seating@VERSION --store STORE --from https://clodhub.com` and runs its suites.

@@ -1,6 +1,6 @@
 {
   "name": "seating",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "title": "Seating",
   "description": "Seats for a table: random or ordered seating, joining under a checked name, leaving, returning to an existing stack, removing a player and the host's controls, for people and computer players.",
   "facilities": [
@@ -92,7 +92,7 @@
         "tests/web.test.ts"
       ],
       "tools": {
-        "node": "26.5.0"
+        "node": "26.5"
       },
       "fixtures": [
         "tests/fixtures/names.json",
@@ -107,8 +107,8 @@
         "apple"
       ],
       "tools": {
-        "python3": "3.12.8",
-        "swiftc": "6.4.2"
+        "python3": "3.12",
+        "swiftc": "6.4"
       },
       "fixtures": [
         "tests/apple/main.swift"
@@ -123,9 +123,9 @@
         "android"
       ],
       "tools": {
-        "python3": "3.12.8",
-        "kotlinc": "2.2.0",
-        "java": "26.0.1"
+        "java": "26.0",
+        "kotlinc": "2.2",
+        "python3": "3.12"
       },
       "fixtures": [
         "tests/android/Main.kt"
@@ -134,11 +134,11 @@
     }
   ],
   "tools": {
-    "node": "26.5.0",
-    "python3": "3.12.8",
-    "swiftc": "6.4.2",
-    "kotlinc": "2.2.0",
-    "java": "26.0.1"
+    "node": "26.5",
+    "python3": "3.12",
+    "swiftc": "6.4",
+    "kotlinc": "2.2",
+    "java": "26.0"
   },
   "platforms": [
     "android",
@@ -156,7 +156,7 @@
     "scenarios": "Three people and a computer sit in a nine-seat room: numbers 1 to 4 are given in join order, then fixed at random when the host starts. A person leaves a running game and later returns to the same seat and stack; with `returnToStack` off the way back is shut. The host removes a computer player; with `hostRemovesPeople` on, a person too.",
     "updates": "Patch updates replace files; the seat state shape is `interfaces/seating-state.schema.json` version 1.0.0 and `migration.json` describes export and import of seat assignments as newline-delimited JSON with a checksum per record. Removal deletes the owned sources and the application's imports; the application's stored seat assignments stay in the room's own storage."
   },
-  "agentInstructions": "Select `ourapps-ae/seating` once per recipe. Map the recipe's players question to `minimumPlayers` and `maximumPlayers`. Connect the `guest-identity` requirement to the guest-identity component, then connect the provided `seating` to turn-engine (as `seating`), computer-players (as `seating`) and tournament (as `seating`). Seating is `random` unless the house rules say `order`.",
+  "agentInstructions": "Select `clodhub/seating` once per recipe. Map the recipe's players question to `minimumPlayers` and `maximumPlayers`. Connect the `guest-identity` requirement to the guest-identity component, then connect the provided `seating` to turn-engine (as `seating`), computer-players (as `seating`) and tournament (as `seating`). Seating is `random` unless the house rules say `order`.",
   "developerInstructions": "Nothing to supply: no accounts or keys. Pass the same name rule your clients use (guest-identity). If you keep a house-rules file, read the four `players` values into the settings. Use `seatRows` in your lobby screen and keep the text and icons in your own language files. To check it works, run the commands below.",
   "suitability": {
     "format": 1,
@@ -179,13 +179,13 @@
   "classes": [
     {
       "reference": {
-        "name": "ourapps-ae/seating-class",
+        "name": "clodhub/seating-class",
         "version": "1.1.0",
-        "digest": "61df5d165b4f17d637bdd45beacf39f25b6d2a64f043ddecdc66d0ea8776e7bb"
+        "digest": "779824fd6c5f8edbbc21ff6500b75e3b596f4c4cdf91fca769daace802d24c5a"
       },
       "descriptor": {
         "format": 2,
-        "name": "ourapps-ae/seating-class",
+        "name": "clodhub/seating-class",
         "version": "1.1.0",
         "title": "Seating",
         "summary": "Seats at a table: taking, leaving and starting when enough are taken",
@@ -254,7 +254,7 @@
           },
           {
             "path": "classes/seating-class/seating.json",
-            "digest": "69bcab6877714760a79905b5884ced37b1bc48b6abf71b16b18e5f14d80eba31"
+            "digest": "ceb446c6a20f64192cc06bc0690e0742e89dbca0470c5ec58262a54ee0f32b6f"
           }
         ],
         "verification": [
@@ -286,9 +286,9 @@
   ],
   "implements": [
     {
-      "name": "ourapps-ae/seating-class",
+      "name": "clodhub/seating-class",
       "version": "1.1.0",
-      "digest": "61df5d165b4f17d637bdd45beacf39f25b6d2a64f043ddecdc66d0ea8776e7bb"
+      "digest": "779824fd6c5f8edbbc21ff6500b75e3b596f4c4cdf91fca769daace802d24c5a"
     }
   ],
   "upstream": [],
@@ -315,10 +315,10 @@
     "owners": [
       "Level N Ltd"
     ],
-    "contact": "https://github.com/ourapps-ae/seating/issues",
-    "repository": "https://github.com/ourapps-ae/seating",
+    "contact": "https://github.com/clodhub/seating/issues",
+    "repository": "https://github.com/clodhub/seating",
     "updates": {
-      "source": "https://github.com/ourapps-ae/seating/releases",
+      "source": "https://github.com/clodhub/seating/releases",
       "strategy": "manual"
     }
   },

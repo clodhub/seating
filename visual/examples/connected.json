@@ -7,12 +7,12 @@
   "focus": "component",
   "definitions": [
     {
-      "id": "ourapps-ae.seating",
+      "id": "clodhub.seating",
       "name": "Seating",
       "kind": "component",
       "status": "example",
-      "package": "ourapps-ae/seating",
-      "version": "0.9.0",
+      "package": "clodhub/seating",
+      "version": "0.10.0",
       "ports": [
         {
           "id": "guest-identity",
@@ -109,7 +109,7 @@
     {
       "id": "component",
       "name": "Seating",
-      "definition": "ourapps-ae.seating",
+      "definition": "clodhub.seating",
       "configuration": {}
     },
     {
