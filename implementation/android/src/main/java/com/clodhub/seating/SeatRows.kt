@@ -1,4 +1,4 @@
-package ae.seating
+package com.clodhub.seating
 
 // Rows of the seat list shown before a game starts; text stays with the application.
 enum class Removable { NONE, COMPUTERS, EVERYONE }

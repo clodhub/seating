@@ -1,7 +1,7 @@
-import ae.seating.Removable
-import ae.seating.SeatPlayer
-import ae.seating.canTakeSeat
-import ae.seating.seatRows
+import com.clodhub.seating.Removable
+import com.clodhub.seating.SeatPlayer
+import com.clodhub.seating.canTakeSeat
+import com.clodhub.seating.seatRows
 
 fun main() {
     val players = listOf(SeatPlayer("p3", "Cy", 2, true), SeatPlayer("p1", "Al", 0, false), SeatPlayer("p2", "Bo", 1, true))

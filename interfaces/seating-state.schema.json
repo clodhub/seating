@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "ae/seating-state",
+  "title": "com.clodhub/seating-state",
   "x-version": "1.0.0",
-  "description": "The seat state a seating component keeps (SeatingState of ae/seating): seats, the host and the ids that left a running game without the right to return.",
+  "description": "The seat state a seating component keeps (SeatingState of com.clodhub/seating): seats, the host and the ids that left a running game without the right to return.",
   "type": "object",
   "required": [
     "seats",

@@ -1,17 +1,17 @@
 {
-  "id": "clodhub.seating",
+  "id": "com.clodhub.seating",
   "name": "Seating",
   "kind": "component",
   "status": "example",
-  "package": "clodhub/seating",
-  "version": "0.10.0",
+  "package": "pkg:clod/com.clodhub/seating",
+  "version": "0.11.0",
   "ports": [
     {
       "id": "guest-identity",
       "name": "Guest identity",
       "direction": "input",
       "kind": "interface",
-      "type": "ae/guest-identity",
+      "type": "com.clodhub/guest-identity",
       "version": "1.0.0",
       "required": true,
       "cardinality": "one"
@@ -21,7 +21,7 @@
       "name": "Seating",
       "direction": "output",
       "kind": "interface",
-      "type": "ae/seating",
+      "type": "com.clodhub/seating",
       "version": "1.0.0"
     }
   ],

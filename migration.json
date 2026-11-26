@@ -1,7 +1,7 @@
 {
   "format": 1,
   "stores": [
-    { "id": "seat-assignments", "schema": { "name": "ae/seating-state", "version": "1.0.0", "file": "interfaces/seating-state.schema.json" } }
+    { "id": "seat-assignments", "schema": { "name": "com.clodhub/seating-state", "version": "1.0.0", "file": "interfaces/seating-state.schema.json" } }
   ],
   "export": [
     { "format": "ndjson", "portable": true, "operation": "exportAll", "description": "One line per seat, one for the host, one per person who left a running game; each line carries a sha256 of its content." }

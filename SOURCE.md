@@ -15,6 +15,6 @@ Reference revision: `19905b75dbea89fbfd424d67fe26c81aaed0e018`. Extraction sourc
 - `implementation/server/migrate.ts` <- new (`generated-platform`): ndjson export and import of the seat state with a sha256 per record, for `migration.json`.
 - `implementation/web/lobby.ts` <- `web/src/screens.ts` 113-140 (lobby rows: seat number `seat + 1`, computer mark, first computer marked, remove button only for computers) and 86-92 (`enterButton`: seated, full, in game): `seatRows`, `canTakeSeat`. DOM building, icons and text left in the recipe.
 - `implementation/apple/Sources/SeatRows.swift` <- `ios/OurPoker/Sources/LobbyScreen.swift` 34-50 (same rows); `SeatScreen.swift` is a video monitor tile, not seat logic, and was left behind.
-- `implementation/android/src/main/java/ae/seating/SeatRows.kt` <- `android/.../ui/LobbyScreen.kt` 69-83 (same rows); `SeatScreen.kt` is the video monitor tile and was left behind. Not compiled here (no kotlinc).
+- `implementation/android/src/main/java/com/clodhub/seating/SeatRows.kt` <- `android/.../ui/LobbyScreen.kt` 69-83 (same rows); `SeatScreen.kt` is the video monitor tile and was left behind. Not compiled here (no kotlinc).
 - `authoring/integration.test.ts`: new; seating over guest-identity's `createIdentityApi`.
 - `interfaces/seating-state.schema.json`, `migration.json`, `examples/consumer.ts`, tests: new.

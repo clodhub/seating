@@ -11,13 +11,13 @@ Settings (all optional): `minimumPlayers` (default 2), `maximumPlayers` (default
 - `minimumPlayers` (integer; optional; default `2`)
 - `maximumPlayers` (integer; optional; default `9`)
 - `seating` (string, identifier; optional; default `random`)
-- `returnToStack` (boolean; optional; default `True`)
-- `hostRemovesPeople` (boolean; optional; default `False`)
+- `returnToStack` (boolean; optional; default `true`)
+- `hostRemovesPeople` (boolean; optional; default `false`)
 
 ## Artefacts and dependencies
 `component.json` maps every `implementation/` source into `components/seating/`:
 
-- `implementation/android/src/main/java/ae/seating/SeatRows.kt` -> `components/seating/android/src/main/java/ae/seating/SeatRows.kt`
+- `implementation/android/src/main/java/com/clodhub/seating/SeatRows.kt` -> `components/seating/android/src/main/java/com/clodhub/seating/SeatRows.kt`
 - `implementation/apple/Sources/SeatRows.swift` -> `components/seating/apple/Sources/SeatRows.swift`
 - `implementation/server/migrate.ts` -> `components/seating/server/migrate.ts`
 - `implementation/server/seating.ts` -> `components/seating/server/seating.ts`
@@ -27,11 +27,11 @@ Dependencies: none.
 `tools.lock.json` pins verification tools: node 26.5, python3 3.12, swiftc 6.4, kotlinc 2.2, java 26.0. Licence: `Apache-2.0` (`LICENCE`, `NOTICE`).
 
 ## Provided interfaces
-- `interfaces/seating.json` defines `seating` (ae/seating) version 1.0.0: an OpenRPC 1.3.2 document, one method per function (a member of a created object is `<Type>.<member>`), with parameter, result and data types as JSON Schema 2020-12 (`components.schemas`) and thrown errors under `errors`.
-- `interfaces/seating-state.schema.json` (ae/seating-state 1.0.0) is a JSON Schema 2020-12 document of the stored seat state.
+- `interfaces/seating.json` defines `seating` (com.clodhub/seating) version 1.0.0: an OpenRPC 1.3.2 document, one method per function (a member of a created object is `<Type>.<member>`), with parameter, result and data types as JSON Schema 2020-12 (`components.schemas`) and thrown errors under `errors`.
+- `interfaces/seating-state.schema.json` (com.clodhub/seating-state 1.0.0) is a JSON Schema 2020-12 document of the stored seat state.
 
 ## Required interfaces
-- `guest-identity` (ae/guest-identity) version 1.0.0, supplied by the recipe or application.
+- `guest-identity` (com.clodhub/guest-identity) version 1.0.0, supplied by the recipe or application.
 
 Each `interfaces/required-<id>.json` is a byte copy of the providing component's document.
 
